@@ -1,0 +1,111 @@
+* {
+    background-color: #000000;
+}
+header {
+    background-color: black;
+}
+.header-container {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+}
+.linh {
+    width: 40px;
+    height: 40px;
+    margin: 10px 10px 10px 10px;
+    border-radius: 100px;
+}
+.space {
+    margin-left: 65px;
+    margin-right: 65px;
+}
+p {
+    color: white;
+    font-family: sans-serif;
+    font-weight: 600;
+    margin-top: 20px;
+}
+main {
+    margin: 0 15px 0 15px;
+}
+.body-container {
+    background-color: #1f1f1f;
+    padding: 10px;
+    border-radius: 30px;
+}
+/* .body-container-header {
+    height: 20px;
+    background-color: #1f1f1f;
+    border-radius: 30px;
+
+} */
+.column {
+    background-color: #1f1f1f;
+    
+}
+.body-image {
+    display: flex;
+    width: 140px;
+    height: 140px;
+    margin: 10px 10px 10px 110px;
+    border-radius: 100px; 
+}
+.phone{
+    margin-right: 10px;
+}
+.column .fb-name {
+    background-color: #1f1f1f;
+    margin-left: 130px;
+    font-size: 18px;
+}
+.row {
+    background-color: #1f1f1f;
+    display: flex;
+    flex-direction: row;
+}
+.sub-row {
+    display: flex;
+    flex-direction: row;
+    background-color: #353535;
+    width: 200px;
+    /* padding: 0 5px 0 5px; */
+    margin-left: 10px;
+    border-radius: 30px;
+}
+.facebook {
+    background-color: #353535;
+    padding: 10px 5px 0 10px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    width: 30px;
+    height: 30px;
+}
+.ca-nhan {
+    background-color: #353535;
+    padding: -5px 5px 0 5px;
+    font-size: 15px;
+}
+.ket-ban {
+    background-color: #353535;
+    padding: -5px 5px 0 5px;
+    font-size: 15px;
+}
+.message {
+    display: flex;
+    flex-direction: row;
+}
+.info-block {
+    background-color: #1f1f1f;
+}
+.info {
+    flex-shrink: 1;
+    font-size: 15px;
+    color: #b2b2b2;
+    background-color: #1f1f1f;
+    text-align: center;
+
+}
+.input-message {
+    display: flex;
+    flex-direction: row;
+}
