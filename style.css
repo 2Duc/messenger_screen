@@ -1,6 +1,10 @@
 * {
     background-color: #000000;
 }
+body {
+    margin: 10px;
+    overflow: scroll;
+}
 header {
     background-color: black;
 }
@@ -18,6 +22,9 @@ header {
 .space {
     margin-left: 65px;
     margin-right: 65px;
+}
+.call {
+    margin-right: 0;
 }
 p {
     color: white;
@@ -70,15 +77,26 @@ main {
     width: 200px;
     /* padding: 0 5px 0 5px; */
     margin-left: 10px;
-    border-radius: 30px;
+    border-radius: 40px;
 }
 .facebook {
     background-color: #353535;
-    padding: 10px 5px 0 10px;
-    border-top-left-radius: 30px;
+    padding: 15px 5px 0 10px;
+    border-top-left-radius: 35px;
     border-bottom-left-radius: 30px;
-    width: 30px;
-    height: 30px;
+    width: 20px;
+    height: 20px;
+}
+.add-friend {
+    background-color: #353535;
+    padding: 15px 5px 0 10px;
+    border-top-left-radius: 35px;
+    border-bottom-left-radius: 30px;
+    width: 20px;
+    height: 20px;
+}
+.add-friend .ket-ban {
+    margin-left: 20px;
 }
 .ca-nhan {
     background-color: #353535;
@@ -90,10 +108,50 @@ main {
     padding: -5px 5px 0 5px;
     font-size: 15px;
 }
+.body-container-body {
+    margin-top: 15px;
+}
+.user-message {
+    display: flex;
+    flex-direction: row;
+    width: 300px;
+    padding: 5px;
+    background-color: #1171F3;
+    border-radius: 30px;
+}
+.user-message p {
+    background-color: #1171F3;
+}
+.user-multiple-message {
+    display: flex;
+    flex-direction: row;
+    width: 300px;
+    margin: 5px;
+    padding: 5px;
+    background-color: #1171F3;
+    border-radius: 30px;
+}
+.user-message-block {
+    background-color: #1171F3;
+    margin: 5px;
+}
+.user-multiple-message .user-message p {
+    background-color: #1171F3;
+}
 .message {
     display: flex;
     flex-direction: row;
+    width: max-content;
 }
+.friend-message {
+    background-color: #1f1f1f;
+}
+.message p {
+    background-color: #1f1f1f;
+    flex-wrap: wrap;
+}
+
+
 .info-block {
     background-color: #1f1f1f;
 }
@@ -108,4 +166,13 @@ main {
 .input-message {
     display: flex;
     flex-direction: row;
+    position: fixed;
+}
+.seen-picture {
+    display: flex;
+    width: 15px;
+    height: 15px;
+    margin: 10px 10px 10px 10px;
+    align-items: end;
+    border-radius: 100px;
 }
